@@ -117,10 +117,10 @@ also be opened and fine-tuned in Icon Composer. On macOS 15 Xcode builds a flat 
 
 ## Contributing
 
-Bug reports, ideas and translations are welcome — please open an
-[issue](https://github.com/tedem/Zipure-macOS/issues) first. Pull requests should keep the
-engine tests passing (`swift test --package-path Packages/ZipureKit`) and follow the project's
-`.swift-format` style.
+Bug reports, ideas and translations are welcome: please open an
+[issue](https://github.com/tedem/Zipure-macOS/issues) first.
+[CONTRIBUTING.md](CONTRIBUTING.md) explains the setup, the checks and how commit messages are
+written.
 
 ## License
 
