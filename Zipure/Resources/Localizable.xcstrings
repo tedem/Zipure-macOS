@@ -1,0 +1,1509 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ %@, %@, %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ %2$@, %3$@, %4$@"
+          }
+        }
+      }
+    },
+    "%@ (%@)" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ (%2$@)"
+          }
+        }
+      }
+    },
+    "%@ Website" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Web Sitesi"
+          }
+        }
+      }
+    },
+    "%lld cleaned archives will be saved here." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld temizlenmiş arşiv buraya kaydedilecek."
+          }
+        }
+      }
+    },
+    "%lld files" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld dosya"
+          }
+        }
+      }
+    },
+    "%lld items (%@) will be left out of the cleaned copies. The originals are not changed." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld öğe (%2$@) temizlenmiş kopyalara alınmayacak. Orijinaller değiştirilmez."
+          }
+        }
+      }
+    },
+    "%lld items have paths that point outside the archive folder (such as ../). Zipure never extracts files, but be careful when opening this archive with other tools." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld öğenin yolu arşiv klasörünün dışını gösteriyor (../ gibi). Zipure dosyaları hiçbir zaman açmaz, ancak bu arşivi başka araçlarla açarken dikkatli olun."
+          }
+        }
+      }
+    },
+    "%lld items · %@ · %lld to remove (%@)" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld öğe · %2$@ · %3$lld kaldırılacak (%4$@)"
+          }
+        }
+      }
+    },
+    "%lld removed" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld kaldırıldı"
+          }
+        }
+      }
+    },
+    "%lld removed · %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld kaldırıldı · %2$@"
+          }
+        }
+      }
+    },
+    "%lld removed · %@ saved · new size %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld kaldırıldı · %2$@ kazanıldı · yeni boyut %3$@"
+          }
+        }
+      }
+    },
+    "%lld unwanted items · %@ to remove" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld gereksiz öğe · %2$@ kaldırılacak"
+          }
+        }
+      }
+    },
+    "%lld unwanted of %lld items · %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%2$lld öğeden %1$lld gereksiz · %3$@"
+          }
+        }
+      }
+    },
+    ".DS_Store files and custom folder icons." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ".DS_Store dosyaları ve özel klasör simgeleri."
+          }
+        }
+      }
+    },
+    "^[%lld item](inflect: true)" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld öğe"
+          }
+        }
+      }
+    },
+    "__MACOSX folders and ._ files created when compressing on a Mac." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac’te sıkıştırırken oluşan __MACOSX klasörleri ve ._ dosyaları."
+          }
+        }
+      }
+    },
+    "A file in the archive is damaged, so the cleaned copy could not be verified. The original was not changed." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arşivdeki bir dosya bozuk olduğu için temizlenmiş kopya doğrulanamadı. Orijinal değiştirilmedi."
+          }
+        }
+      }
+    },
+    "About %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Hakkında"
+          }
+        }
+      }
+    },
+    "Add" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ekle"
+          }
+        }
+      }
+    },
+    "Add Archives" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arşiv Ekle"
+          }
+        }
+      }
+    },
+    "Add Archives…" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arşiv Ekle…"
+          }
+        }
+      }
+    },
+    "Add ZIP Archives" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ZIP Arşivi Ekle"
+          }
+        }
+      }
+    },
+    "Add ZIP archives to clean" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temizlenecek ZIP arşivlerini ekle"
+          }
+        }
+      }
+    },
+    "All" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tümü"
+          }
+        }
+      }
+    },
+    "Already clean" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zaten temiz"
+          }
+        }
+      }
+    },
+    "Already clean · %lld items" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zaten temiz · %lld öğe"
+          }
+        }
+      }
+    },
+    "Also removes Windows files and system folders copied from disks." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Windows dosyalarını ve disklerden kopyalanan sistem klasörlerini de kaldırır."
+          }
+        }
+      }
+    },
+    "Archive" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arşiv"
+          }
+        }
+      }
+    },
+    "Archives" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arşivler"
+          }
+        }
+      }
+    },
+    "Archives you clean will be listed here." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temizlediğiniz arşivler burada listelenir."
+          }
+        }
+      }
+    },
+    "Ask each time" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Her seferinde sor"
+          }
+        }
+      }
+    },
+    "Ask for confirmation before cleaning" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temizlemeden önce onay iste"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vazgeç"
+          }
+        }
+      }
+    },
+    "Choose" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seç"
+          }
+        }
+      }
+    },
+    "Choose Archives…" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arşiv Seç…"
+          }
+        }
+      }
+    },
+    "Choose Each Time" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Her Seferinde Seç"
+          }
+        }
+      }
+    },
+    "Choose what to remove and where to save" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neyin kaldırılacağını ve nereye kaydedileceğini seçin"
+          }
+        }
+      }
+    },
+    "Choose Where to Save" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaydedilecek Yeri Seçin"
+          }
+        }
+      }
+    },
+    "Choose…" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seç…"
+          }
+        }
+      }
+    },
+    "Clean" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temizle"
+          }
+        }
+      }
+    },
+    "Clean %lld Archives" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Arşivi Temizle"
+          }
+        }
+      }
+    },
+    "Clean %lld archives?" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld arşiv temizlensin mi?"
+          }
+        }
+      }
+    },
+    "Clean %lld Archives…" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Arşivi Temizle…"
+          }
+        }
+      }
+    },
+    "Clean Archive" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arşivi Temizle"
+          }
+        }
+      }
+    },
+    "Clean archives. Keep what matters." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arşivleri temizleyin. Önemli olanı koruyun."
+          }
+        }
+      }
+    },
+    "Clean Archive…" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arşivi Temizle…"
+          }
+        }
+      }
+    },
+    "Clean this archive?" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu arşiv temizlensin mi?"
+          }
+        }
+      }
+    },
+    "Cleaned archive: about %@, %lld items kept." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temizlenmiş arşiv: yaklaşık %1$@, %2$lld öğe korunacak."
+          }
+        }
+      }
+    },
+    "Cleaned archives will be saved in this folder." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temizlenmiş arşivler bu klasöre kaydedilecek."
+          }
+        }
+      }
+    },
+    "Cleaning" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temizleme"
+          }
+        }
+      }
+    },
+    "Cleaning %lld of %lld: %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temizleniyor %1$lld/%2$lld: %3$@"
+          }
+        }
+      }
+    },
+    "Cleaning and verifying…" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temizleniyor ve doğrulanıyor…"
+          }
+        }
+      }
+    },
+    "Cleaning complete" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temizlik tamamlandı"
+          }
+        }
+      }
+    },
+    "Cleaning profile" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temizleme profili"
+          }
+        }
+      }
+    },
+    "Cleaning profile: what will be removed" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temizleme profili: neyin kaldırılacağı"
+          }
+        }
+      }
+    },
+    "Cleaning stopped" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temizlik durduruldu"
+          }
+        }
+      }
+    },
+    "Clear" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temizle"
+          }
+        }
+      }
+    },
+    "Clear History" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geçmişi Temizle"
+          }
+        }
+      }
+    },
+    "Clear the cleaning history?" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temizleme geçmişi silinsin mi?"
+          }
+        }
+      }
+    },
+    "Could not be cleaned" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temizlenemeyenler"
+          }
+        }
+      }
+    },
+    "Custom" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Özel"
+          }
+        }
+      }
+    },
+    "Date" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tarih"
+          }
+        }
+      }
+    },
+    "Delete all history entries" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tüm geçmiş kayıtlarını sil"
+          }
+        }
+      }
+    },
+    "Delete from History" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geçmişten Sil"
+          }
+        }
+      }
+    },
+    "Developed by" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geliştiren:"
+          }
+        }
+      }
+    },
+    "Developer" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geliştirici"
+          }
+        }
+      }
+    },
+    "Done" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bitti"
+          }
+        }
+      }
+    },
+    "Done · %lld files removed · %@ saved" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tamamlandı · %1$lld dosya kaldırıldı · %2$@ kazanıldı"
+          }
+        }
+      }
+    },
+    "Drop area for ZIP archives" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ZIP arşivleri için bırakma alanı"
+          }
+        }
+      }
+    },
+    "Drop ZIP archives here. Zipure removes system clutter without recompressing your files, and never changes the original." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ZIP arşivlerini buraya bırakın. Zipure dosyalarınızı yeniden sıkıştırmadan sistem kalıntılarını kaldırır ve orijinali hiçbir zaman değiştirmez."
+          }
+        }
+      }
+    },
+    "Every cleaned archive was reopened and verified. Originals were not changed." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Her temizlenmiş arşiv yeniden açılıp doğrulandı. Orijinaller değiştirilmedi."
+          }
+        }
+      }
+    },
+    "Example" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Örnek"
+          }
+        }
+      }
+    },
+    "Failed" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Başarısız"
+          }
+        }
+      }
+    },
+    "File" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dosya"
+          }
+        }
+      }
+    },
+    "File name suffix" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dosya adı soneki"
+          }
+        }
+      }
+    },
+    "Finder metadata" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finder verileri"
+          }
+        }
+      }
+    },
+    "Folder" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klasör"
+          }
+        }
+      }
+    },
+    "History" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geçmiş"
+          }
+        }
+      }
+    },
+    "In a chosen folder" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seçilen bir klasöre"
+          }
+        }
+      }
+    },
+    "It may have been moved, renamed or deleted. You can choose a new one in Settings." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taşınmış, yeniden adlandırılmış veya silinmiş olabilir. Ayarlar’dan yenisini seçebilirsiniz."
+          }
+        }
+      }
+    },
+    "Keep" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kalacak"
+          }
+        }
+      }
+    },
+    "kept" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "korunacak"
+          }
+        }
+      }
+    },
+    "Made by %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ tarafından geliştirildi"
+          }
+        }
+      }
+    },
+    "No History Yet" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Henüz Geçmiş Yok"
+          }
+        }
+      }
+    },
+    "None" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yok"
+          }
+        }
+      }
+    },
+    "Nothing to clean" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temizlenecek bir şey yok"
+          }
+        }
+      }
+    },
+    "Nothing to remove" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaldırılacak bir şey yok"
+          }
+        }
+      }
+    },
+    "Opens a panel to pick ZIP archives or folders." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ZIP arşivlerini veya klasörleri seçmek için bir panel açar."
+          }
+        }
+      }
+    },
+    "Optional. .Spotlight-V100, .Trashes, .fseventsd and similar folders copied from a disk. Usually junk, but check the preview first." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İsteğe bağlı. Bir diskten kopyalanan .Spotlight-V100, .Trashes, .fseventsd ve benzeri klasörler. Genellikle gereksizdir, ama önce önizlemeye bakın."
+          }
+        }
+      }
+    },
+    "Optional. Thumbs.db, desktop.ini and $RECYCLE.BIN from Windows. Some apps rely on desktop.ini." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İsteğe bağlı. Windows’tan kalan Thumbs.db, desktop.ini ve $RECYCLE.BIN. Bazı uygulamalar desktop.ini dosyasına ihtiyaç duyar."
+          }
+        }
+      }
+    },
+    "Output" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Çıktı"
+          }
+        }
+      }
+    },
+    "Overall progress" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genel ilerleme"
+          }
+        }
+      }
+    },
+    "Partly removed" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kısmen kaldırılacak"
+          }
+        }
+      }
+    },
+    "partly removed" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "kısmen kaldırılacak"
+          }
+        }
+      }
+    },
+    "Password-protected" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parola korumalı"
+          }
+        }
+      }
+    },
+    "Path points outside the archive folder" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yol, arşiv klasörünün dışını gösteriyor"
+          }
+        }
+      }
+    },
+    "Preview contents" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İçeriği önizle"
+          }
+        }
+      }
+    },
+    "Preview Contents…" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İçeriği Önizle…"
+          }
+        }
+      }
+    },
+    "Preview what will be removed" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neyin kaldırılacağını önizle"
+          }
+        }
+      }
+    },
+    "Preview: %lld items will be removed" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Önizleme: %lld öğe kaldırılacak"
+          }
+        }
+      }
+    },
+    "Profile" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil"
+          }
+        }
+      }
+    },
+    "Recommended" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Önerilen"
+          }
+        }
+      }
+    },
+    "Remove" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaldırılacaklar"
+          }
+        }
+      }
+    },
+    "Remove All" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tümünü Kaldır"
+          }
+        }
+      }
+    },
+    "Remove Finished" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bitenleri Kaldır"
+          }
+        }
+      }
+    },
+    "Remove from List" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listeden Kaldır"
+          }
+        }
+      }
+    },
+    "Remove · %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaldırılacak · %@"
+          }
+        }
+      }
+    },
+    "Removed %lld files from %lld archives and saved %@." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%2$lld arşivden %1$lld dosya kaldırıldı, %3$@ kazanıldı."
+          }
+        }
+      }
+    },
+    "Removed %lld files · saved %@ · %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld dosya kaldırıldı · %2$@ kazanıldı · %3$@"
+          }
+        }
+      }
+    },
+    "Removes macOS and Windows clutter from ZIP archives." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ZIP arşivlerindeki macOS ve Windows kalıntılarını temizler."
+          }
+        }
+      }
+    },
+    "Removes only macOS metadata: __MACOSX, ._ files and .DS_Store." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yalnızca macOS meta verilerini kaldırır: __MACOSX, ._ dosyaları ve .DS_Store."
+          }
+        }
+      }
+    },
+    "Resource forks" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaynak çatalları"
+          }
+        }
+      }
+    },
+    "Result" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sonuç"
+          }
+        }
+      }
+    },
+    "Save" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaydet"
+          }
+        }
+      }
+    },
+    "Save Cleaned Archive" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temizlenmiş Arşivi Kaydet"
+          }
+        }
+      }
+    },
+    "Save cleaned archives" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temizlenmiş arşivleri kaydet"
+          }
+        }
+      }
+    },
+    "Save Here" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buraya Kaydet"
+          }
+        }
+      }
+    },
+    "Saved To" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaydedildiği Yer"
+          }
+        }
+      }
+    },
+    "Scan Again" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeniden Tara"
+          }
+        }
+      }
+    },
+    "Scanning" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taranıyor"
+          }
+        }
+      }
+    },
+    "Scanning archives…" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arşivler taranıyor…"
+          }
+        }
+      }
+    },
+    "Scanning…" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taranıyor…"
+          }
+        }
+      }
+    },
+    "Search" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ara"
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ayarlar"
+          }
+        }
+      }
+    },
+    "Show" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Göster"
+          }
+        }
+      }
+    },
+    "Show %@ in Finder" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ dosyasını Finder’da göster"
+          }
+        }
+      }
+    },
+    "Show cleaned archive in Finder" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temizlenmiş arşivi Finder’da göster"
+          }
+        }
+      }
+    },
+    "Show in Finder" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finder’da Göster"
+          }
+        }
+      }
+    },
+    "Show in Finder when done" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bitince Finder’da göster"
+          }
+        }
+      }
+    },
+    "Show past cleanings" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geçmiş temizlemeleri göster"
+          }
+        }
+      }
+    },
+    "Show results when done" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bitince sonuçları göster"
+          }
+        }
+      }
+    },
+    "Show which files were removed" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hangi dosyaların kaldırıldığını göster"
+          }
+        }
+      }
+    },
+    "Split (multi-part) archives are not supported." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bölünmüş (çok parçalı) arşivler desteklenmiyor."
+          }
+        }
+      }
+    },
+    "System folders" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sistem klasörleri"
+          }
+        }
+      }
+    },
+    "Technical Details" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teknik Ayrıntılar"
+          }
+        }
+      }
+    },
+    "The archive contains too many files to be processed safely." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arşiv, güvenle işlenemeyecek kadar çok dosya içeriyor."
+          }
+        }
+      }
+    },
+    "The archive is damaged or incomplete. The original was not changed." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arşiv bozuk veya eksik. Orijinal değiştirilmedi."
+          }
+        }
+      }
+    },
+    "The original archive is never changed, moved or overwritten." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Orijinal arşiv hiçbir zaman değiştirilmez, taşınmaz veya üzerine yazılmaz."
+          }
+        }
+      }
+    },
+    "The original archive is never overwritten. Choose a different name." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Orijinal arşivin üzerine asla yazılmaz. Farklı bir ad seçin."
+          }
+        }
+      }
+    },
+    "The output folder is no longer available" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Çıktı klasörüne artık ulaşılamıyor"
+          }
+        }
+      }
+    },
+    "There is not enough free disk space. About %@ is needed." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeterli boş disk alanı yok. Yaklaşık %@ gerekiyor."
+          }
+        }
+      }
+    },
+    "This archive contains %lld password-protected items. They are kept exactly as they are; no password is needed." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu arşivde parola korumalı %lld öğe var. Olduğu gibi korunurlar; parola gerekmez."
+          }
+        }
+      }
+    },
+    "This file is not a ZIP archive." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu dosya bir ZIP arşivi değil."
+          }
+        }
+      }
+    },
+    "This only deletes the list. Your archives are not affected." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yalnızca liste silinir. Arşivleriniz etkilenmez."
+          }
+        }
+      }
+    },
+    "Thorough" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kapsamlı"
+          }
+        }
+      }
+    },
+    "Turn on at least one category to clean archives." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arşivleri temizlemek için en az bir kategoriyi açın."
+          }
+        }
+      }
+    },
+    "Uses the categories you turn on below." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aşağıda açtığınız kategorileri kullanır."
+          }
+        }
+      }
+    },
+    "Version" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sürüm"
+          }
+        }
+      }
+    },
+    "will be removed, %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "kaldırılacak, %@"
+          }
+        }
+      }
+    },
+    "Windows metadata" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Windows verileri"
+          }
+        }
+      }
+    },
+    "—" : {
+      "shouldTranslate" : false
+    }
+  },
+  "version" : "1.0"
+}
