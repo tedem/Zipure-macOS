@@ -2,7 +2,7 @@
 //  ZipArchiveLayout.swift
 //  Zipure
 //
-//  Copyright © 2026 tedem. All rights reserved.
+//  Copyright © 2026 tedem. Licensed under the MIT License.
 //
 
 import Foundation

@@ -2,7 +2,7 @@
 #
 #  preview-icon.sh — renders AppIcon.icon in every macOS appearance with Icon Composer's ictool.
 #
-#  Copyright © 2026 tedem. All rights reserved.
+#  Copyright © 2026 tedem. Licensed under the MIT License.
 #
 #  Usage: scripts/preview-icon.sh [output folder]   (default: build/icon-preview)
 #

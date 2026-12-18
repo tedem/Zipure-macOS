@@ -2,7 +2,7 @@
 //  IntegrityAndSafetyTests.swift
 //  Zipure
 //
-//  Copyright © 2026 tedem. All rights reserved.
+//  Copyright © 2026 tedem. Licensed under the MIT License.
 //
 //  Covers the roadmap's test matrix: CRC verification, damaged and hostile archives,
 //  encryption, special characters, path traversal, many files, and other tools.

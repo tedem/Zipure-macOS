@@ -3,7 +3,7 @@
 //  Package.swift
 //  Zipure
 //
-//  Copyright © 2026 tedem. All rights reserved.
+//  Copyright © 2026 tedem. Licensed under the MIT License.
 //
 //  Builds the archive engine (Zipure/Services/ArchiveEngine, linked into Sources) as a
 //  standalone library so it can be tested from the command line with

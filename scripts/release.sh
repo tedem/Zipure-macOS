@@ -2,7 +2,7 @@
 #
 #  release.sh — builds Zipure for distribution.
 #
-#  Copyright © 2026 tedem. All rights reserved.
+#  Copyright © 2026 tedem. Licensed under the MIT License.
 #
 #  Usage:
 #    scripts/release.sh dmg        # Developer ID signed, notarized DMG (for tedem.dev)
