@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<!--
+  Source of .github/assets/banner.jpg (2560x1280) and social-preview.jpg (1280x640).
+  Rendered at 1280x640 with Chrome headless on a Mac; see .github/assets/source/README.md.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Zipure</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+
+  /* The app icon's palette: deep indigo, a teal tide and a gold sparkle. */
+  body {
+    position: relative;
+    font-family: -apple-system, "SF Pro Display", system-ui, sans-serif;
+    color: #eef1ff;
+    background:
+      radial-gradient(640px 440px at 4% 104%, rgb(5 158 189 / .26) 0%, transparent 70%),
+      radial-gradient(780px 540px at 80% 4%, rgb(88 72 214 / .34) 0%, transparent 65%),
+      linear-gradient(160deg, #15123a 0%, #0a0a1c 58%, #060814 100%);
+  }
+
+  /* A light grain, as on the icon's glass. */
+  body::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: .4;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    pointer-events: none;
+  }
+
+  .copy { position: absolute; left: 80px; top: 104px; width: 480px; }
+
+  .icon {
+    display: block;
+    width: 116px;
+    height: 116px;
+    margin-left: -12px;
+    filter: drop-shadow(0 18px 30px rgb(0 0 0 / .5));
+  }
+
+  h1 {
+    margin-top: 22px;
+    font-size: 86px;
+    font-weight: 700;
+    line-height: .95;
+    letter-spacing: -3px;
+  }
+
+  .tagline {
+    margin-top: 20px;
+    font-size: 29px;
+    font-weight: 600;
+    line-height: 1.22;
+    letter-spacing: -.4px;
+    color: #cdd2f2;
+  }
+
+  .tagline em {
+    font-style: normal;
+    background: linear-gradient(90deg, #4cdbf0, #8f86ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 34px; }
+
+  .chip {
+    padding: 7px 15px;
+    border-radius: 999px;
+    background: rgb(190 200 255 / .07);
+    box-shadow: inset 0 0 0 1px rgb(190 200 255 / .16);
+    font-family: ui-monospace, "SF Mono", monospace;
+    font-size: 15px;
+    font-weight: 500;
+    color: #cdd2f2;
+  }
+
+  /* The archive preview, running past the right and bottom edges. */
+  .window {
+    position: absolute;
+    left: 604px;
+    top: 92px;
+    width: 700px;
+    height: 600px;
+    border-radius: 16px;
+    background: linear-gradient(180deg, #1c1b2e 0%, #15152a 100%);
+    box-shadow:
+      0 0 0 1px rgb(190 200 255 / .14),
+      0 50px 100px -24px rgb(0 0 0 / .8),
+      0 0 140px -20px rgb(88 72 214 / .4);
+    overflow: hidden;
+    font-size: 15px;
+  }
+
+  .titlebar {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    height: 58px;
+    padding: 0 20px;
+    border-bottom: 1px solid rgb(255 255 255 / .07);
+    background: rgb(255 255 255 / .025);
+  }
+
+  .lights { display: flex; gap: 8px; }
+  .lights i { width: 12px; height: 12px; border-radius: 50%; }
+  .lights i:nth-child(1) { background: #ff5f57; }
+  .lights i:nth-child(2) { background: #febc2e; }
+  .lights i:nth-child(3) { background: #28c840; }
+
+  .title { margin-left: 10px; font-weight: 600; font-size: 15px; }
+  .title small { display: block; font-weight: 400; font-size: 12px; color: #8d90ad; margin-top: 1px; }
+
+  .filter {
+    display: flex;
+    margin-left: auto;
+    margin-right: 28px;
+    padding: 3px;
+    border-radius: 8px;
+    background: rgb(255 255 255 / .06);
+    font-size: 13px;
+    color: #a9acc6;
+  }
+
+  .filter span { padding: 4px 14px; border-radius: 6px; }
+  .filter .on { background: rgb(255 255 255 / .13); color: #fff; }
+
+  .tree { padding: 10px 40px 10px 12px; }
+
+  .row {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    height: 28px;
+    padding: 0 10px;
+    border-radius: 7px;
+    color: #e7e9f8;
+  }
+
+  .row:nth-child(even) { background: rgb(255 255 255 / .025); }
+  .row.removed .name { color: #8d90ad; }
+
+  .chev { width: 12px; color: #6f7290; font-size: 13px; text-align: center; }
+  .row svg { width: 18px; height: 18px; flex: none; }
+  .folder { fill: #4cb8f0; }
+  .doc { fill: none; stroke: #a9acc6; stroke-width: 1.6; stroke-linejoin: round; }
+  .row.removed .folder { fill: #7a7d99; }
+
+  .name { flex: 1; white-space: nowrap; }
+  .size { width: 70px; text-align: right; color: #8d90ad; font-variant-numeric: tabular-nums; font-size: 13px; }
+
+  /* The app's EntryStatusTag. */
+  .tag {
+    width: 200px;
+    text-align: right;
+  }
+
+  .tag span {
+    display: inline-block;
+    padding: 2px 9px;
+    border-radius: 999px;
+    font-size: 12px;
+    background: rgb(255 255 255 / .07);
+    color: #a9acc6;
+  }
+
+  .tag .remove { background: rgb(255 159 10 / .14); color: #ffb340; }
+
+  .indent-1 { padding-left: 34px; }
+  .indent-2 { padding-left: 58px; }
+
+  /* The result, as the results sheet sums it up. */
+  .result {
+    position: absolute;
+    left: 24px;
+    right: 52px;
+    top: 420px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 20px;
+    border-radius: 12px;
+    background: linear-gradient(90deg, rgb(48 209 88 / .13), rgb(76 219 240 / .08));
+    box-shadow: inset 0 0 0 1px rgb(48 209 88 / .28);
+  }
+
+  .result svg { width: 30px; height: 30px; flex: none; }
+  .result b { display: block; font-size: 16px; font-weight: 600; }
+  .result small { display: block; margin-top: 2px; font-size: 13px; color: #a9d8c0; }
+</style>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute">
+    <symbol id="folder" viewBox="0 0 20 20"><path class="folder" d="M2 5.5A1.5 1.5 0 0 1 3.5 4h4l1.6 1.8h7.4A1.5 1.5 0 0 1 18 7.3v7.2a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 2 14.5Z"/></symbol>
+    <symbol id="doc" viewBox="0 0 20 20"><path class="doc" d="M5 2.8h6.5L15.5 7v10.2H5Z M11.5 2.8V7h4"/></symbol>
+  </svg>
+
+  <div class="copy">
+    <img class="icon" src="../logo.png" alt="">
+    <h1>Zipure</h1>
+    <p class="tagline">Clean archives.<br><em>Keep what matters.</em></p>
+    <div class="chips">
+      <span class="chip">__MACOSX &amp; ._*</span>
+      <span class="chip">.DS_Store</span>
+      <span class="chip">no recompression</span>
+      <span class="chip">original untouched</span>
+      <span class="chip">CRC-32 verified</span>
+      <span class="chip">free &amp; open source</span>
+    </div>
+  </div>
+
+  <div class="window">
+    <div class="titlebar">
+      <div class="lights"><i></i><i></i><i></i></div>
+      <div class="title">Brand Kit.zip<small>36 items · 2.2 MB · Recommended profile</small></div>
+      <div class="filter"><span class="on">All</span><span>Remove</span><span>Keep</span></div>
+    </div>
+
+    <div class="tree">
+      <div class="row"><span class="chev">▾</span><svg><use href="#folder"/></svg><span class="name">Brand Kit</span><span class="size">2.1 MB</span><span class="tag"><span>Partly removed</span></span></div>
+      <div class="row removed indent-1"><span class="chev"></span><svg><use href="#doc"/></svg><span class="name">.DS_Store</span><span class="size">6 KB</span><span class="tag"><span class="remove">Remove · Finder metadata</span></span></div>
+      <div class="row indent-1"><span class="chev">▸</span><svg><use href="#folder"/></svg><span class="name">Fonts</span><span class="size">226 KB</span><span class="tag"><span>Partly removed</span></span></div>
+      <div class="row indent-1"><span class="chev">▸</span><svg><use href="#folder"/></svg><span class="name">Logos</span><span class="size">735 KB</span><span class="tag"><span>Partly removed</span></span></div>
+      <div class="row indent-1"><span class="chev">▾</span><svg><use href="#folder"/></svg><span class="name">Photos</span><span class="size">1 MB</span><span class="tag"><span>Partly removed</span></span></div>
+      <div class="row removed indent-2"><span class="chev"></span><svg><use href="#doc"/></svg><span class="name">.DS_Store</span><span class="size">6 KB</span><span class="tag"><span class="remove">Remove · Finder metadata</span></span></div>
+      <div class="row indent-2"><span class="chev"></span><svg><use href="#doc"/></svg><span class="name">studio-01.jpg</span><span class="size">249 KB</span><span class="tag"><span>Keep</span></span></div>
+      <div class="row indent-2"><span class="chev"></span><svg><use href="#doc"/></svg><span class="name">studio-02.jpg</span><span class="size">468 KB</span><span class="tag"><span>Keep</span></span></div>
+      <div class="row indent-2"><span class="chev"></span><svg><use href="#doc"/></svg><span class="name">team.jpg</span><span class="size">290 KB</span><span class="tag"><span>Keep</span></span></div>
+      <div class="row indent-1"><span class="chev"></span><svg><use href="#doc"/></svg><span class="name">Guidelines.pdf</span><span class="size">200 KB</span><span class="tag"><span>Keep</span></span></div>
+      <div class="row indent-1"><span class="chev"></span><svg><use href="#doc"/></svg><span class="name">README.txt</span><span class="size">10 bytes</span><span class="tag"><span>Keep</span></span></div>
+      <div class="row removed"><span class="chev">▸</span><svg><use href="#folder"/></svg><span class="name">__MACOSX</span><span class="size">3 KB</span><span class="tag"><span class="remove">Remove · Resource forks</span></span></div>
+    </div>
+
+    <div class="result">
+      <svg viewBox="0 0 30 30"><path d="M15 2.5 25 6.3v7.4c0 6.3-4.2 11.4-10 13.8C9.2 25.1 5 20 5 13.7V6.3Z" fill="#30d158"/><path d="m10 15 3.4 3.4L20.2 11" fill="none" stroke="#06210f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div><b>Brand Kit-cleaned.zip · verified</b><small>24 items removed · 27 KB smaller · original unchanged</small></div>
+    </div>
+  </div>
+</body>
+</html>
