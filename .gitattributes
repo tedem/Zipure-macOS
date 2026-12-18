@@ -8,6 +8,7 @@
 *.icns binary
 
 # Development files stay out of source archives (`git archive`, GitHub downloads).
+/.github export-ignore
 /.husky export-ignore
 /.editorconfig export-ignore
 /.gitattributes export-ignore
