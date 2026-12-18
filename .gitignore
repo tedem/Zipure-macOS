@@ -10,3 +10,6 @@ DerivedData/
 xcuserdata/
 *.xcuserstate
 .swiftpm/
+
+# npm
+node_modules/
