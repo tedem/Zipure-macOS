@@ -6,7 +6,18 @@ A macOS app that removes system clutter from ZIP archives — `__MACOSX` folders
 `.DS_Store` and, if you want, Windows and disk leftovers — **without recompressing anything and
 without ever changing the original archive**.
 
-Made by [tedem](https://tedem.dev).
+Free and open source. Made by [tedem](https://tedem.dev).
+
+## Download
+
+Get the latest signed and notarized DMG from
+[Releases](https://github.com/tedem/Zipure-macOS/releases/latest). Requires macOS 15 or later.
+
+## Privacy
+
+Zipure works entirely on your Mac. It has no network access, collects no data and has no
+analytics. It only reads the archives you give it, and only writes the cleaned copy where you
+choose. The cleaning history is a local file you can clear at any time.
 
 ## Features
 
@@ -104,8 +115,17 @@ The app icon is a Liquid Glass icon (`Zipure/Resources/AppIcon.icon`), generated
 `scripts/make-icon.py` and previewed in every appearance with `scripts/preview-icon.sh`. It can
 also be opened and fine-tuned in Icon Composer. On macOS 15 Xcode builds a flat fallback from it.
 
-Requires macOS 15 or later.
+## Contributing
+
+Bug reports, ideas and translations are welcome — please open an
+[issue](https://github.com/tedem/Zipure-macOS/issues) first. Pull requests should keep the
+engine tests passing (`swift test --package-path Packages/ZipureKit`) and follow the project's
+`.swift-format` style.
+
+## License
+
+Zipure is released under the [MIT License](LICENSE).
 
 ---
 
-© 2026 [tedem](https://tedem.dev). All rights reserved.
+© 2026 [tedem](https://tedem.dev). Released under the [MIT License](LICENSE).

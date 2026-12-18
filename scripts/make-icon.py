@@ -3,7 +3,7 @@
 #  make-icon.py
 #  Zipure
 #
-#  Copyright © 2026 tedem. All rights reserved.
+#  Copyright © 2026 tedem. Licensed under the MIT License.
 #
 #  Builds Zipure's Liquid Glass app icon as an Icon Composer document
 #  (Zipure/Resources/AppIcon.icon): flat SVG layers plus icon.json. macOS adds the glass,
