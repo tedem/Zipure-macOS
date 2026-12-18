@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "lineLength": 100,
+  "indentation": {
+    "spaces": 4
+  },
+  "maximumBlankLines": 1,
+  "respectsExistingLineBreaks": true,
+  "lineBreakBeforeControlFlowKeywords": false,
+  "lineBreakBeforeEachArgument": false,
+  "lineBreakBeforeEachGenericRequirement": true,
+  "lineBreakBetweenDeclarationAttributes": false,
+  "multiElementCollectionTrailingCommas": true,
+  "orderedImports": {
+    "includeConditionalImports": false,
+    "shouldGroupImports": true
+  },
+  "rules": {
+    "AlwaysUseLowerCamelCase": true,
+    "NeverForceUnwrap": true,
+    "NeverUseForceTry": true,
+    "NeverUseImplicitlyUnwrappedOptionals": true,
+    "UseEarlyExits": true,
+    "UseTripleSlashForDocumentationComments": true,
+    "UseSingleLinePropertyGetter": true,
+    "OrderedImports": true,
+    "NoAccessLevelOnExtensionDeclaration": true,
+    "UseExplicitNilCheckInConditions": true,
+    "UseShorthandTypeNames": true,
+    "UseLetInEveryBoundCaseVariable": true,
+    "ReturnVoidInsteadOfEmptyTuple": true,
+    "DoNotUseSemicolons": true,
+    "NoEmptyLinesOpeningClosingBraces": true,
+    "OneCasePerLine": true,
+    "OneVariableDeclarationPerLine": true
+  }
+}
