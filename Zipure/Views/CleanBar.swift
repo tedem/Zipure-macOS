@@ -37,8 +37,8 @@ struct CleanBar: View {
                 Spacer()
 
                 Menu("Clear") {
-                    Button("Remove Finished") { store.removeFinished() }
-                    Button("Remove All") { store.removeAll() }
+                    Button("Remove finished") { store.removeFinished() }
+                    Button("Remove all") { store.removeAll() }
                 }
                 .menuStyle(.borderlessButton)
                 .fixedSize()
@@ -61,7 +61,7 @@ struct CleanBar: View {
     @ViewBuilder
     private var summary: some View {
         if store.isScanning {
-            Text("Scanning archives…")
+            Text("Scanning archives...")
         } else if !store.itemsNeedingCleaning.isEmpty {
             Text(
                 "\(store.pendingJunkCount) unwanted items · \(store.pendingRemovableBytes.formattedByteCount) to remove"
@@ -80,9 +80,9 @@ struct CleanBar: View {
         // An ellipsis means a panel will ask where to save.
         switch outputLocation {
         case .askEachTime:
-            return count > 1 ? "Clean \(count) Archives…" : "Clean Archive…"
+            return count > 1 ? "Clean \(count) archives..." : "Clean archive..."
         case .chosenFolder:
-            return count > 1 ? "Clean \(count) Archives" : "Clean Archive"
+            return count > 1 ? "Clean \(count) archives" : "Clean archive"
         }
     }
 }

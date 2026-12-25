@@ -25,7 +25,7 @@ struct ZipureApp: App {
             }
 
             CommandGroup(replacing: .newItem) {
-                Button("Add Archives…") {
+                Button("Add archives...") {
                     Task {
                         appDelegate.store.add(await FileAccessCoordinator.chooseArchives())
                     }
@@ -39,7 +39,7 @@ struct ZipureApp: App {
             }
 
             CommandGroup(replacing: .help) {
-                Button("\(AppInfo.name) Website") {
+                Button("\(AppInfo.name) website") {
                     AppInfo.openWebsite()
                 }
             }

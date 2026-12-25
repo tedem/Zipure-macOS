@@ -34,7 +34,7 @@ struct HomeView: View {
                 .frame(maxWidth: 400)
             }
 
-            Button("Choose Archives…", action: onBrowse)
+            Button("Choose archives...", action: onBrowse)
                 .controlSize(.large)
                 .buttonStyle(.borderedProminent)
                 .keyboardShortcut("o")

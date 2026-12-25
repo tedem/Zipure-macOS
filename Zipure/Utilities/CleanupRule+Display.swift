@@ -22,9 +22,9 @@ extension CleanupRule {
         case .resourceForks: "__MACOSX folders and ._ files created when compressing on a Mac."
         case .finderMetadata: ".DS_Store files and custom folder icons."
         case .systemFolders:
-            "Optional. .Spotlight-V100, .Trashes, .fseventsd and similar folders copied from a disk. Usually junk, but check the preview first."
+            "Optional. .Spotlight-V100, .Trashes, .fseventsd, and similar folders copied from a disk. Usually junk, but check the preview first."
         case .windowsMetadata:
-            "Optional. Thumbs.db, desktop.ini and $RECYCLE.BIN from Windows. Some apps rely on desktop.ini."
+            "Optional. Thumbs.db, desktop.ini, and $RECYCLE.BIN from Windows. Some apps rely on desktop.ini."
         }
     }
 
@@ -49,7 +49,7 @@ extension CleaningProfile {
 
     var summary: LocalizedStringResource {
         switch self {
-        case .recommended: "Removes only macOS metadata: __MACOSX, ._ files and .DS_Store."
+        case .recommended: "Removes only macOS metadata: __MACOSX, ._ files, and .DS_Store."
         case .thorough: "Also removes Windows files and system folders copied from disks."
         case .custom: "Uses the categories you turn on below."
         }

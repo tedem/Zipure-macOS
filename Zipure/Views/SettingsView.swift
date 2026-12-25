@@ -98,7 +98,7 @@ struct SettingsView: View {
                         } else {
                             Text("None").foregroundStyle(.secondary)
                         }
-                        Button("Choose…", action: chooseOutputFolder)
+                        Button("Choose...", action: chooseOutputFolder)
                     }
                 }
             }
@@ -113,7 +113,7 @@ struct SettingsView: View {
             }
 
             Label(
-                "The original archive is never changed, moved or overwritten.",
+                "The original archive is never changed, moved, or overwritten.",
                 systemImage: "lock.shield"
             )
             .font(.callout)

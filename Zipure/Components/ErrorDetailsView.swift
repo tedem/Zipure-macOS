@@ -30,7 +30,7 @@ struct ErrorDetailsView: View {
                 .font(.callout)
 
             if let details, !details.isEmpty {
-                DisclosureGroup("Technical Details", isExpanded: $isExpanded) {
+                DisclosureGroup("Technical details", isExpanded: $isExpanded) {
                     Text(details)
                         .font(.caption.monospaced())
                         .foregroundStyle(.secondary)

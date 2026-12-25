@@ -17,7 +17,7 @@ struct HistoryView: View {
         Group {
             if history.entries.isEmpty {
                 ContentUnavailableView(
-                    "No History Yet",
+                    "No history yet",
                     systemImage: "clock.arrow.circlepath",
                     description: Text("Archives you clean will be listed here.")
                 )
@@ -28,7 +28,7 @@ struct HistoryView: View {
         .frame(minWidth: 640, minHeight: 320)
         .toolbar {
             ToolbarItem {
-                Button("Clear History", systemImage: "trash") {
+                Button("Clear history", systemImage: "trash") {
                     isConfirmingClear = true
                 }
                 .disabled(history.entries.isEmpty)
@@ -36,9 +36,9 @@ struct HistoryView: View {
             }
         }
         .confirmationDialog("Clear the cleaning history?", isPresented: $isConfirmingClear) {
-            Button("Clear History", role: .destructive) { history.clear() }
+            Button("Clear history", role: .destructive) { history.clear() }
         } message: {
-            Text("This only deletes the list. Your archives are not affected.")
+            Text("This only deletes the list. Your archives aren't affected.")
         }
     }
 
@@ -76,7 +76,7 @@ struct HistoryView: View {
             }
             .width(min: 160, ideal: 220)
 
-            TableColumn("Saved To") { entry in
+            TableColumn("Saved to") { entry in
                 if let output = entry.outputURL {
                     Text(output.path(percentEncoded: false))
                         .lineLimit(1)
@@ -95,7 +95,7 @@ struct HistoryView: View {
                     NSWorkspace.shared.activateFileViewerSelecting(outputs)
                 }
             }
-            Button("Delete from History", role: .destructive) {
+            Button("Delete from history", role: .destructive) {
                 history.remove(ids)
                 selection.subtract(ids)
             }

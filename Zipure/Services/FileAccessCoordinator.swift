@@ -17,7 +17,7 @@ enum FileAccessCoordinator {
     /// Lets the user pick one or more ZIP archives, or folders containing them.
     static func chooseArchives() async -> [URL] {
         let panel = NSOpenPanel()
-        panel.title = String(localized: "Add ZIP Archives")
+        panel.title = String(localized: "Add ZIP archives")
         panel.prompt = String(localized: "Add")
         panel.allowedContentTypes = [.zip]
         panel.allowsMultipleSelection = true
@@ -32,7 +32,7 @@ enum FileAccessCoordinator {
     static func chooseOutputFile(for input: URL, suffix: String) async -> URL? {
         let folder = input.deletingLastPathComponent()
         let panel = NSSavePanel()
-        panel.title = String(localized: "Save Cleaned Archive")
+        panel.title = String(localized: "Save cleaned archive")
         panel.prompt = String(localized: "Save")
         panel.allowedContentTypes = [.zip]
         panel.canCreateDirectories = true
@@ -52,7 +52,7 @@ enum FileAccessCoordinator {
         prompt: String = String(localized: "Choose")
     ) async -> URL? {
         let panel = NSOpenPanel()
-        panel.title = String(localized: "Choose Where to Save")
+        panel.title = String(localized: "Choose where to save")
         panel.message = message ?? ""
         panel.prompt = prompt
         panel.canChooseDirectories = true

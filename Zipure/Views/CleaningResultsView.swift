@@ -33,7 +33,7 @@ struct CleaningResultsView: View {
                 }
 
                 if !summary.failedItems.isEmpty {
-                    Section("Could not be cleaned") {
+                    Section("Couldn't be cleaned") {
                         ForEach(summary.failedItems) { item in
                             VStack(alignment: .leading, spacing: 4) {
                                 Text(item.name)
@@ -90,7 +90,7 @@ struct CleaningResultsView: View {
 
                 if !summary.results.isEmpty {
                     Label(
-                        "Every cleaned archive was reopened and verified. Originals were not changed.",
+                        "Every cleaned archive was reopened and verified. Originals weren't changed.",
                         systemImage: "checkmark.shield"
                     )
                     .font(.caption)

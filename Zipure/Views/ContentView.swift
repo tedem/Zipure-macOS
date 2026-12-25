@@ -63,7 +63,7 @@ struct ContentView: View {
             }
 
             ToolbarItemGroup {
-                Button("Add Archives", systemImage: "plus", action: addArchives)
+                Button("Add archives", systemImage: "plus", action: addArchives)
                     .help("Add ZIP archives to clean")
                     .disabled(store.isCleaning)
 
@@ -88,18 +88,19 @@ struct ContentView: View {
             Button("Clean") { chooseDestinationAndClean() }
         } message: {
             Text(
-                "\(store.pendingJunkCount) items (\(store.pendingRemovableBytes.formattedByteCount)) will be left out of the cleaned copies. The originals are not changed."
+                "\(store.pendingJunkCount) items (\(store.pendingRemovableBytes.formattedByteCount)) will be left out of the cleaned copies. The originals aren't changed."
             )
         }
         .alert("The output folder is no longer available", isPresented: $missingFolderAlert) {
-            Button("Choose Each Time") {
+            Button("Choose each time") {
                 outputLocation = .askEachTime
                 chooseDestinationAndClean()
             }
             Button("Cancel", role: .cancel) {}
         } message: {
             Text(
-                "It may have been moved, renamed or deleted. You can choose a new one in Settings.")
+                "It may have been moved, renamed, or deleted. You can choose a new one in Settings."
+            )
         }
         .onAppear { store.rules = activeRules }
         .onChange(of: activeRules) { _, rules in
@@ -154,7 +155,7 @@ struct ContentView: View {
                         near: first.url,
                         message: String(
                             localized: "\(targets.count) cleaned archives will be saved here."),
-                        prompt: String(localized: "Save Here")
+                        prompt: String(localized: "Save here")
                     )
                 else { return }
                 destination = .folder(folder, suffix: outputSuffix)

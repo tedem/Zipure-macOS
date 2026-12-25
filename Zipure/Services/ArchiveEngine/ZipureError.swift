@@ -41,22 +41,22 @@ nonisolated extension ZipureError: LocalizedError {
     var errorDescription: String? {
         switch self {
         case .notAZipArchive:
-            String(localized: "This file is not a ZIP archive.")
+            String(localized: "This file isn't a ZIP archive.")
         case .corruptArchive:
-            String(localized: "The archive is damaged or incomplete. The original was not changed.")
+            String(localized: "The archive is damaged or incomplete. The original wasn't changed.")
         case .checksumMismatch:
             String(
                 localized:
-                    "A file in the archive is damaged, so the cleaned copy could not be verified. The original was not changed."
+                    "A file in the archive is damaged, so the cleaned copy couldn't be verified. The original wasn't changed."
             )
         case .multiVolumeArchive:
-            String(localized: "Split (multi-part) archives are not supported.")
+            String(localized: "Split (multi-part) archives aren't supported.")
         case .tooManyEntries:
             String(localized: "The archive contains too many files to be processed safely.")
         case .insufficientDiskSpace(let required, _):
             String(
                 localized:
-                    "There is not enough free disk space. About \(Int64(clamping: required).formatted(.byteCount(style: .file))) is needed."
+                    "There isn't enough free disk space. About \(Int64(clamping: required).formatted(.byteCount(style: .file))) is needed."
             )
         case .sameInputAndOutput:
             String(localized: "The original archive is never overwritten. Choose a different name.")
@@ -71,7 +71,7 @@ nonisolated extension ZipureError: LocalizedError {
         case .corruptArchive(let reason):
             "Corrupt archive: \(reason.rawValue)."
         case .checksumMismatch(let path):
-            "CRC-32 mismatch in entry “\(path)”."
+            "CRC-32 mismatch in entry \"\(path)\"."
         case .multiVolumeArchive:
             "The archive spans several disks or volumes."
         case .tooManyEntries:

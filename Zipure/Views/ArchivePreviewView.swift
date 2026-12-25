@@ -141,7 +141,7 @@ struct ArchivePreviewView: View {
                     NoticeBanner(
                         systemImage: "lock.fill",
                         text: Text(
-                            "This archive contains \(encrypted) password-protected items. They are kept exactly as they are; no password is needed."
+                            "This archive contains \(encrypted) password-protected items. They're kept exactly as they are; no password is needed."
                         ),
                         tint: .blue
                     )

@@ -29,15 +29,15 @@ struct ArchiveListView: View {
         }
 
         if item.scanReport != nil {
-            Button("Preview Contents…") { onPreview(item) }
+            Button("Preview contents...") { onPreview(item) }
         }
 
-        Button("Scan Again") { store.rescan(item) }
+        Button("Scan again") { store.rescan(item) }
             .disabled(item.isBusy)
 
         Divider()
 
-        Button("Remove from List", role: .destructive) { store.remove(item) }
+        Button("Remove from list", role: .destructive) { store.remove(item) }
             .disabled(item.isBusy && store.isCleaning)
     }
 }
@@ -96,7 +96,7 @@ struct ArchiveRow: View {
     private var status: some View {
         switch item.phase {
         case .scanning:
-            Text("Scanning…")
+            Text("Scanning...")
         case .ready(let report) where report.isClean:
             Text("Already clean · \(report.entryCount) items")
         case .ready(let report):
@@ -104,13 +104,13 @@ struct ArchiveRow: View {
                 "\(report.junkEntries.count) unwanted of \(report.entryCount) items · \(report.removableBytes.formattedByteCount)"
             )
         case .cleaning:
-            Text("Cleaning and verifying…")
+            Text("Cleaning and verifying...")
         case .cleaned(let result):
             Text(
                 "Removed \(result.removedEntries.count) files · saved \(result.savedBytes.formattedByteCount) · \(result.outputURL.lastPathComponent)"
             )
         case .failed:
-            Text("Could not be cleaned")
+            Text("Couldn't be cleaned")
         }
     }
 

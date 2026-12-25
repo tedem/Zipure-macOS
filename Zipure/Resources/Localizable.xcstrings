@@ -21,12 +21,12 @@
         }
       }
     },
-    "%@ Website" : {
+    "%@ website" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ Web Sitesi"
+            "value" : "%@ web sitesi"
           }
         }
       }
@@ -51,7 +51,7 @@
         }
       }
     },
-    "%lld items (%@) will be left out of the cleaned copies. The originals are not changed." : {
+    "%lld items (%@) will be left out of the cleaned copies. The originals aren't changed." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
@@ -156,12 +156,12 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mac’te sıkıştırırken oluşan __MACOSX klasörleri ve ._ dosyaları."
+            "value" : "Mac'te sıkıştırırken oluşan __MACOSX klasörleri ve ._ dosyaları."
           }
         }
       }
     },
-    "A file in the archive is damaged, so the cleaned copy could not be verified. The original was not changed." : {
+    "A file in the archive is damaged, so the cleaned copy couldn't be verified. The original wasn't changed." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
@@ -176,7 +176,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ Hakkında"
+            "value" : "%@ hakkında"
           }
         }
       }
@@ -191,32 +191,32 @@
         }
       }
     },
-    "Add Archives" : {
+    "Add archives" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Arşiv Ekle"
+            "value" : "Arşiv ekle"
           }
         }
       }
     },
-    "Add Archives…" : {
+    "Add archives..." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Arşiv Ekle…"
+            "value" : "Arşiv ekle..."
           }
         }
       }
     },
-    "Add ZIP Archives" : {
+    "Add ZIP archives" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ZIP Arşivi Ekle"
+            "value" : "ZIP arşivi ekle"
           }
         }
       }
@@ -341,22 +341,22 @@
         }
       }
     },
-    "Choose Archives…" : {
+    "Choose archives..." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Arşiv Seç…"
+            "value" : "Arşiv seç..."
           }
         }
       }
     },
-    "Choose Each Time" : {
+    "Choose each time" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Her Seferinde Seç"
+            "value" : "Her seferinde seç"
           }
         }
       }
@@ -371,22 +371,22 @@
         }
       }
     },
-    "Choose Where to Save" : {
+    "Choose where to save" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kaydedilecek Yeri Seçin"
+            "value" : "Kaydedilecek yeri seçin"
           }
         }
       }
     },
-    "Choose…" : {
+    "Choose..." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Seç…"
+            "value" : "Seç..."
           }
         }
       }
@@ -401,12 +401,12 @@
         }
       }
     },
-    "Clean %lld Archives" : {
+    "Clean %lld archives" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld Arşivi Temizle"
+            "value" : "%lld arşivi temizle"
           }
         }
       }
@@ -421,22 +421,22 @@
         }
       }
     },
-    "Clean %lld Archives…" : {
+    "Clean %lld archives..." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld Arşivi Temizle…"
+            "value" : "%lld arşivi temizle..."
           }
         }
       }
     },
-    "Clean Archive" : {
+    "Clean archive" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Arşivi Temizle"
+            "value" : "Arşivi temizle"
           }
         }
       }
@@ -451,12 +451,12 @@
         }
       }
     },
-    "Clean Archive…" : {
+    "Clean archive..." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Arşivi Temizle…"
+            "value" : "Arşivi temizle..."
           }
         }
       }
@@ -511,12 +511,12 @@
         }
       }
     },
-    "Cleaning and verifying…" : {
+    "Cleaning and verifying..." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Temizleniyor ve doğrulanıyor…"
+            "value" : "Temizleniyor ve doğrulanıyor..."
           }
         }
       }
@@ -571,12 +571,12 @@
         }
       }
     },
-    "Clear History" : {
+    "Clear history" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Geçmişi Temizle"
+            "value" : "Geçmişi temizle"
           }
         }
       }
@@ -591,7 +591,7 @@
         }
       }
     },
-    "Could not be cleaned" : {
+    "Couldn't be cleaned" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
@@ -631,12 +631,12 @@
         }
       }
     },
-    "Delete from History" : {
+    "Delete from history" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Geçmişten Sil"
+            "value" : "Geçmişten sil"
           }
         }
       }
@@ -701,7 +701,7 @@
         }
       }
     },
-    "Every cleaned archive was reopened and verified. Originals were not changed." : {
+    "Every cleaned archive was reopened and verified. Originals weren't changed." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
@@ -791,12 +791,12 @@
         }
       }
     },
-    "It may have been moved, renamed or deleted. You can choose a new one in Settings." : {
+    "It may have been moved, renamed, or deleted. You can choose a new one in Settings." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Taşınmış, yeniden adlandırılmış veya silinmiş olabilir. Ayarlar’dan yenisini seçebilirsiniz."
+            "value" : "Taşınmış, yeniden adlandırılmış veya silinmiş olabilir. Ayarlar'dan yenisini seçebilirsiniz."
           }
         }
       }
@@ -831,12 +831,12 @@
         }
       }
     },
-    "No History Yet" : {
+    "No history yet" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Henüz Geçmiş Yok"
+            "value" : "Henüz geçmiş yok"
           }
         }
       }
@@ -881,7 +881,7 @@
         }
       }
     },
-    "Optional. .Spotlight-V100, .Trashes, .fseventsd and similar folders copied from a disk. Usually junk, but check the preview first." : {
+    "Optional. .Spotlight-V100, .Trashes, .fseventsd, and similar folders copied from a disk. Usually junk, but check the preview first." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
@@ -891,12 +891,12 @@
         }
       }
     },
-    "Optional. Thumbs.db, desktop.ini and $RECYCLE.BIN from Windows. Some apps rely on desktop.ini." : {
+    "Optional. Thumbs.db, desktop.ini, and $RECYCLE.BIN from Windows. Some apps rely on desktop.ini." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "İsteğe bağlı. Windows’tan kalan Thumbs.db, desktop.ini ve $RECYCLE.BIN. Bazı uygulamalar desktop.ini dosyasına ihtiyaç duyar."
+            "value" : "İsteğe bağlı. Windows'tan kalan Thumbs.db, desktop.ini ve $RECYCLE.BIN. Bazı uygulamalar desktop.ini dosyasına ihtiyaç duyar."
           }
         }
       }
@@ -971,12 +971,12 @@
         }
       }
     },
-    "Preview Contents…" : {
+    "Preview contents..." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "İçeriği Önizle…"
+            "value" : "İçeriği önizle..."
           }
         }
       }
@@ -1031,32 +1031,32 @@
         }
       }
     },
-    "Remove All" : {
+    "Remove all" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tümünü Kaldır"
+            "value" : "Tümünü kaldır"
           }
         }
       }
     },
-    "Remove Finished" : {
+    "Remove finished" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bitenleri Kaldır"
+            "value" : "Bitenleri kaldır"
           }
         }
       }
     },
-    "Remove from List" : {
+    "Remove from list" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Listeden Kaldır"
+            "value" : "Listeden kaldır"
           }
         }
       }
@@ -1101,7 +1101,7 @@
         }
       }
     },
-    "Removes only macOS metadata: __MACOSX, ._ files and .DS_Store." : {
+    "Removes only macOS metadata: __MACOSX, ._ files, and .DS_Store." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
@@ -1141,12 +1141,12 @@
         }
       }
     },
-    "Save Cleaned Archive" : {
+    "Save cleaned archive" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Temizlenmiş Arşivi Kaydet"
+            "value" : "Temizlenmiş arşivi kaydet"
           }
         }
       }
@@ -1161,32 +1161,32 @@
         }
       }
     },
-    "Save Here" : {
+    "Save here" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Buraya Kaydet"
+            "value" : "Buraya kaydet"
           }
         }
       }
     },
-    "Saved To" : {
+    "Saved to" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kaydedildiği Yer"
+            "value" : "Kaydedildiği yer"
           }
         }
       }
     },
-    "Scan Again" : {
+    "Scan again" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yeniden Tara"
+            "value" : "Yeniden tara"
           }
         }
       }
@@ -1201,22 +1201,22 @@
         }
       }
     },
-    "Scanning archives…" : {
+    "Scanning archives..." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Arşivler taranıyor…"
+            "value" : "Arşivler taranıyor..."
           }
         }
       }
     },
-    "Scanning…" : {
+    "Scanning..." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Taranıyor…"
+            "value" : "Taranıyor..."
           }
         }
       }
@@ -1256,7 +1256,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ dosyasını Finder’da göster"
+            "value" : "%@ dosyasını Finder'da göster"
           }
         }
       }
@@ -1266,7 +1266,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Temizlenmiş arşivi Finder’da göster"
+            "value" : "Temizlenmiş arşivi Finder'da göster"
           }
         }
       }
@@ -1276,7 +1276,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Finder’da Göster"
+            "value" : "Finder'da göster"
           }
         }
       }
@@ -1286,7 +1286,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bitince Finder’da göster"
+            "value" : "Bitince Finder'da göster"
           }
         }
       }
@@ -1321,7 +1321,7 @@
         }
       }
     },
-    "Split (multi-part) archives are not supported." : {
+    "Split (multi-part) archives aren't supported." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
@@ -1341,12 +1341,12 @@
         }
       }
     },
-    "Technical Details" : {
+    "Technical details" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Teknik Ayrıntılar"
+            "value" : "Teknik ayrıntılar"
           }
         }
       }
@@ -1361,7 +1361,7 @@
         }
       }
     },
-    "The archive is damaged or incomplete. The original was not changed." : {
+    "The archive is damaged or incomplete. The original wasn't changed." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
@@ -1371,7 +1371,7 @@
         }
       }
     },
-    "The original archive is never changed, moved or overwritten." : {
+    "The original archive is never changed, moved, or overwritten." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
@@ -1401,7 +1401,7 @@
         }
       }
     },
-    "There is not enough free disk space. About %@ is needed." : {
+    "There isn't enough free disk space. About %@ is needed." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
@@ -1411,7 +1411,7 @@
         }
       }
     },
-    "This archive contains %lld password-protected items. They are kept exactly as they are; no password is needed." : {
+    "This archive contains %lld password-protected items. They're kept exactly as they are; no password is needed." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
@@ -1421,7 +1421,7 @@
         }
       }
     },
-    "This file is not a ZIP archive." : {
+    "This file isn't a ZIP archive." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
@@ -1431,7 +1431,7 @@
         }
       }
     },
-    "This only deletes the list. Your archives are not affected." : {
+    "This only deletes the list. Your archives aren't affected." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
