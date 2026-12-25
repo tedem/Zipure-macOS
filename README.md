@@ -1,6 +1,6 @@
 # Zipure for Mac
 
-![Zipure: clean ZIP archives of __MACOSX, ._ files and .DS_Store without recompressing, with every result verified and the original untouched](.github/assets/banner.jpg)
+![Zipure: Cleans ZIP archives of system clutter on your Mac](.github/assets/social-preview.png)
 
 **Clean archives. Keep what matters.**
 
