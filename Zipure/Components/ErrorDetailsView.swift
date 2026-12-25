@@ -76,7 +76,7 @@ struct EntryStatusTag: View {
     }
 }
 
-/// A highlighted note above a list, e.g. about encrypted entries.
+/// A highlighted note above a list, for example, about encrypted entries.
 struct NoticeBanner: View {
     let systemImage: String
     let text: Text

@@ -82,7 +82,7 @@ struct IntegrityAndSafetyTests {
     @Test func unusualCompressionIsComparedByteForByte() throws {
         let sandbox = try Sandbox()
         var builder = TestZipBuilder()
-        // Method 12 (bzip2) cannot be decoded here, so it is compared with the original.
+        // Method 12 (bzip2) can't be decoded here, so it is compared with the original.
         var entry = TestZipBuilder.Entry(name: Data("data.bz2".utf8), contents: Data("BZh9…".utf8))
         entry.method = 12
         builder.add(entry)

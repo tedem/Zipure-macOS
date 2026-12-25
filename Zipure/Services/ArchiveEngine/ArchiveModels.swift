@@ -24,7 +24,7 @@ nonisolated struct ArchiveEntry: Identifiable, Hashable, Sendable {
 
     var willBeRemoved: Bool { rule != nil }
 
-    /// The last path component, e.g. `photo.jpg` for `Album/photo.jpg`.
+    /// The last path component, for example, `photo.jpg` for `Album/photo.jpg`.
     var name: String {
         PathComponents.split(path).last ?? path
     }
@@ -72,7 +72,7 @@ nonisolated struct ScanReport: Sendable {
 nonisolated struct VerificationSummary: Sendable, Equatable {
     /// Entries decoded and checked against their CRC-32.
     var checksumVerified = 0
-    /// Entries that cannot be decoded (encrypted, unusual compression), compared byte for
+    /// Entries that can't be decoded (encrypted, unusual compression), compared byte for
     /// byte with the original instead.
     var byteCompared = 0
 }

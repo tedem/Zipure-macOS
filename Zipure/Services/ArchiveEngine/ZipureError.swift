@@ -7,7 +7,7 @@
 
 import Foundation
 
-/// Errors produced while reading, cleaning or verifying an archive.
+/// Errors produced while reading, cleaning, or verifying an archive.
 ///
 /// `errorDescription` is a plain-language message for the user; `technicalDetails` carries
 /// the precise cause for the optional details view. Neither contains file contents.
@@ -21,17 +21,17 @@ nonisolated enum ZipureError: Error, Equatable, Sendable {
         case verificationFailed
     }
 
-    /// The file does not look like a ZIP archive at all.
+    /// The file doesn't look like a ZIP archive at all.
     case notAZipArchive
     /// The archive is damaged or truncated.
     case corruptArchive(reason: CorruptionReason)
-    /// An entry's data does not match its recorded CRC-32 checksum.
+    /// An entry's data doesn't match its recorded CRC-32 checksum.
     case checksumMismatch(path: String)
-    /// Split or spanned archives (`.z01`, `.z02`, …) are not supported.
+    /// Split or spanned archives (`.z01`, `.z02`, ...) aren't supported.
     case multiVolumeArchive
     /// The archive has more entries than Zipure is willing to process.
     case tooManyEntries
-    /// There is not enough free space to write the cleaned archive.
+    /// There isn't enough free space to write the cleaned archive.
     case insufficientDiskSpace(required: UInt64, available: UInt64)
     /// Input and output point to the same file; the original is never overwritten.
     case sameInputAndOutput

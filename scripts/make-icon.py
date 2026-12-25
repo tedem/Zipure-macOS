@@ -9,7 +9,7 @@
 #  (Zipure/Resources/AppIcon.icon): flat SVG layers plus icon.json. macOS adds the glass,
 #  light, depth and the light, dark, clear and tinted appearances at runtime.
 #
-#  Concept: a glass zipper opens and releases a burst of pure light; dust drifts away.
+#  Concept: A glass zipper opens and releases a burst of pure light; dust drifts away.
 #  "Clean, protected, essential."
 #
 #  Usage:   python3 scripts/make-icon.py

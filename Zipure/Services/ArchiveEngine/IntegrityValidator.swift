@@ -12,11 +12,11 @@ import zlib
 ///
 /// 1. The archive is parsed again and must list exactly the kept entries, in order.
 /// 2. Every stored or deflated entry is decompressed and checked against its CRC-32.
-/// 3. Entries that cannot be decoded (encrypted, or unusual compression methods) are
+/// 3. Entries that can't be decoded (encrypted, or unusual compression methods) are
 ///    compared byte for byte with the original instead.
 ///
 /// Decompression is streamed and stops as soon as an entry produces more data than it
-/// declares, so hostile "compression bombs" cannot exhaust memory or disk.
+/// declares, so hostile "compression bombs" can't exhaust memory or disk.
 nonisolated enum IntegrityValidator {
     private static let localHeaderSize = 30
     private static let bufferSize = 256 << 10
@@ -190,7 +190,7 @@ nonisolated enum IntegrityValidator {
                 } while stream.avail_in > 0 || stream.avail_out == 0
             }
 
-            // All input consumed and no more output: the stream is truncated.
+            // All input consumed and no more output: The stream is truncated.
             if !finished, remaining == 0, length == 0, !madeProgress {
                 throw ZipureError.corruptArchive(reason: .unexpectedEndOfFile)
             }

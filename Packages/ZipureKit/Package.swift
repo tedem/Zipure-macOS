@@ -8,7 +8,7 @@
 //  Builds the archive engine (Zipure/Services/ArchiveEngine, linked into Sources) as a
 //  standalone library so it can be tested from the command line with
 //  `swift test --package-path Packages/ZipureKit`. The app compiles the same files. It lives in a subfolder so that opening the project
-//  folder in Xcode does not open it as a package instead of Zipure.xcodeproj.
+//  folder in Xcode doesn't open it as a package instead of Zipure.xcodeproj.
 //
 
 import PackageDescription

@@ -70,7 +70,7 @@ func entryNames(of archive: URL) throws -> [String] {
         .map(String.init)
 }
 
-/// SHA-256 of a file, to prove it was not modified.
+/// SHA-256 of a file, to prove it wasn't modified.
 func sha256(of file: URL) throws -> String {
     SHA256.hash(data: try Data(contentsOf: file)).map { String(format: "%02x", $0) }.joined()
 }
@@ -91,9 +91,9 @@ func extract(_ entry: String, from archive: URL) throws -> String {
 
 // MARK: - Hand-built archives
 
-/// Builds ZIP archives byte by byte, to cover layouts that the system `zip` tool does not
+/// Builds ZIP archives byte by byte, to cover layouts that the system `zip` tool doesn't
 /// produce on demand: full ZIP64 records, data descriptors, prepended data, comments,
-/// legacy (CP437) names, hostile paths and entries that lie about their size.
+/// legacy (CP437) names, hostile paths, and entries that lie about their size.
 struct TestZipBuilder {
     struct Entry {
         var name: Data

@@ -65,7 +65,7 @@ extension CleaningProfile {
 }
 
 extension UInt64 {
-    /// File-size formatting, e.g. "1.2 MB".
+    /// File-size formatting, for example, "1.2 MB".
     var formattedByteCount: String {
         Int64(clamping: self).formatted(.byteCount(style: .file))
     }

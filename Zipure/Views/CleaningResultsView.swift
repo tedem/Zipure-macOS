@@ -104,7 +104,7 @@ struct CleaningResultsView: View {
     }
 }
 
-/// The section header for one cleaned archive: counts, output file and size.
+/// The section header for one cleaned archive: counts, output file, and size.
 private struct ResultHeader: View {
     let name: String
     let result: CleanResult
@@ -147,7 +147,7 @@ private struct ResultHeader: View {
     }
 }
 
-/// One removed file: its path, category and size.
+/// One removed file: its path, category, and size.
 struct RemovedEntryRow: View {
     let entry: ArchiveEntry
 

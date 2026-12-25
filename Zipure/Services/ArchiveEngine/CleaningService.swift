@@ -7,7 +7,7 @@
 
 import Foundation
 
-/// Where a cleaned archive goes. The original archive is never modified, renamed or moved.
+/// Where a cleaned archive goes. The original archive is never modified, renamed, or moved.
 nonisolated enum CleanDestination: Sendable, Equatable {
     /// Write to this exact file (chosen in a save panel), replacing it if it exists.
     case file(URL)
@@ -93,7 +93,7 @@ nonisolated enum CleaningService {
         return result.withOutputURL(outputURL)
     }
 
-    /// The first free name of the form `name-cleaned.zip`, `name-cleaned 2.zip`, …
+    /// The first free name of the form `name-cleaned.zip`, `name-cleaned 2.zip`, ...
     static func uniqueURL(for input: URL, in folder: URL, suffix: String) -> URL {
         let trimmed = suffix.trimmingCharacters(in: .whitespaces)
         let suffix = trimmed.isEmpty ? CleanDestination.defaultSuffix : trimmed

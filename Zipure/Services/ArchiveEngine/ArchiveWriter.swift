@@ -186,7 +186,7 @@ nonisolated struct ArchiveWriter {
         data.appendLittleEndian(ZipSignature.endOfCentralDirectory)
         data.appendLittleEndian(UInt16(0))
         data.appendLittleEndian(UInt16(0))
-        // Values that do not fit are saturated, which tells readers to use the ZIP64 record.
+        // Values that don't fit are saturated, which tells readers to use the ZIP64 record.
         data.appendLittleEndian(UInt16(clamping: entryCount))
         data.appendLittleEndian(UInt16(clamping: entryCount))
         data.appendLittleEndian(UInt32(clamping: directorySize))

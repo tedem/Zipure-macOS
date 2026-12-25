@@ -70,7 +70,7 @@ final class ArchiveItem: Identifiable {
         if case .failed(let failure) = phase { failure } else { nil }
     }
 
-    /// Scanned, has something to remove, and is not being processed.
+    /// Scanned, has something to remove, and isn't being processed.
     var needsCleaning: Bool {
         if case .ready(let report) = phase {
             return !report.isClean

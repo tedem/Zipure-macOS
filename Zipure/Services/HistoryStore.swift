@@ -31,7 +31,7 @@ struct HistoryEntry: Codable, Identifiable, Hashable {
     }
 }
 
-/// Keeps a local record of past cleanings in Application Support. Only names, paths and
+/// Keeps a local record of past cleanings in Application Support. Only names, paths, and
 /// counts are stored; nothing leaves the Mac.
 @Observable
 final class HistoryStore {

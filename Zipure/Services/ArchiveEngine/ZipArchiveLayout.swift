@@ -81,7 +81,8 @@ nonisolated struct ZipArchiveLayout: Sendable {
     let comment: Data
     /// Whether the archive contains ZIP64 end records.
     let usesZip64: Bool
-    /// Number of bytes stored before the archive's own offsets begin (e.g. a self-extractor stub).
+    /// Number of bytes stored before the archive's own offsets begin (for example, a
+    /// self-extractor stub).
     ///
     /// Absolute position = stored offset + `offsetBias`.
     let offsetBias: UInt64

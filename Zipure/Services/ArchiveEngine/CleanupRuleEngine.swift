@@ -13,10 +13,10 @@ nonisolated enum CleanupRule: String, CaseIterable, Codable, Identifiable, Senda
     case resourceForks
     /// `.DS_Store` files and custom folder icons (`Icon\r`).
     case finderMetadata
-    /// Volume-level folders such as `.Spotlight-V100`, `.Trashes` and `.fseventsd`.
-    /// Optional: they are usually junk, but not always, so they are off by default.
+    /// Volume-level folders such as `.Spotlight-V100`, `.Trashes`, and `.fseventsd`.
+    /// Optional: They are usually junk, but not always, so they are off by default.
     case systemFolders
-    /// `Thumbs.db`, `desktop.ini` and `$RECYCLE.BIN` left behind by Windows. Optional.
+    /// `Thumbs.db`, `desktop.ini`, and `$RECYCLE.BIN` left behind by Windows. Optional.
     case windowsMetadata
 
     var id: String { rawValue }
