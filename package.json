@@ -2,20 +2,13 @@
   "$schema": "https://www.schemastore.org/package.json",
   "name": "zipure-macos",
   "version": "1.0.0",
-  "description": "Zipure for Mac: clean ZIP archives of system clutter without touching the original.",
+  "description": "Zipure for Mac: Clean ZIP archives of system clutter without touching the original.",
   "private": true,
   "type": "module",
   "scripts": {
-    "prepare": "husky",
+    "prepare": "solo install",
     "check": "xcrun swift-format lint --strict --recursive Zipure Packages/ZipureKit/Package.swift Packages/ZipureKit/Tests && swift test --package-path Packages/ZipureKit && xcodebuild -project Zipure.xcodeproj -scheme Zipure -destination 'generic/platform=macOS' -quiet build",
     "fix": "xcrun swift-format format --in-place --recursive Zipure Packages/ZipureKit/Package.swift Packages/ZipureKit/Tests"
-  },
-  "devDependencies": {
-    "@commitlint/cli": "^21.3.0",
-    "@commitlint/config-conventional": "^21.3.0",
-    "@tedem/commitlint-plugin-copyedit": "^0.2.0",
-    "husky": "^9.1.7",
-    "lint-staged": "^17.7.0"
   },
   "repository": {
     "type": "git",
@@ -33,5 +26,8 @@
   "bugs": {
     "url": "https://github.com/tedem/Zipure-macOS/issues"
   },
-  "homepage": "https://github.com/tedem/Zipure-macOS#readme"
+  "homepage": "https://github.com/tedem/Zipure-macOS#readme",
+  "devDependencies": {
+    "@tedem/solo": "^0.3.0"
+  }
 }
